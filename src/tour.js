@@ -80,13 +80,13 @@ function finishTour(){
 
     document.getElementById("quizCard").innerHTML = `
 
-        <h2>🎉 Tour Completed!</h2>
+        <h2>🎉 Visite terminée !</h2>
 
-        <p>Thank you for visiting.</p>
+        <p>Merci de votre visite.</p>
 
         <button id="restartBtn">
 
-            Restart Tour
+            Recommencer la visite
 
         </button>
 
