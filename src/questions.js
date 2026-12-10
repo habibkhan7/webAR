@@ -3,11 +3,11 @@ export const questions = [
 {
     audio: "audio1",
 
-    question: "Quel lieu emblématique êtes-vous sur le point de découvrir ?",
+    question: "¿Cuál de estos lugares emblemáticos estás a punto de descubrir?",
 
     answers: [
-        "Les Grottes d'Hercule.",
-        "La Kasbah de Tanger."
+        "Las Grutas de Hércules.",
+        "La Kasbah de Tánger."
     ],
 
     correct: 0
@@ -16,11 +16,11 @@ export const questions = [
 {
     audio: "audio2",
 
-    question: "Qu'est-ce qui rend particulière l'ouverture des Grottes d'Hercule donnant sur la mer ?",
+    question: "¿Qué tiene de especial la abertura de las Cuevas de Hércules que da al mar?",
 
     answers: [
-        "Elle ressemble à la forme de l'Afrique et a été sculptée par les vagues de l'océan Atlantique.",
-        "Elle a été taillée par d'anciens peuples et ressemble à la forme de l'Europe."
+        "Se parece a la forma de África y fue esculpida por las olas del océano Atlántico.",
+        "Fue tallada por antiguos pueblos y se parece a la forma de Europa."
     ],
 
     correct: 0
@@ -29,11 +29,11 @@ export const questions = [
 {
     audio: "audio3",
 
-    question: "Selon la mythologie grecque, qu'aurait fait Hercule à cet endroit ?",
+    question: "Según la mitología griega, ¿qué se dice que hizo Hércules en este lugar?",
 
     answers: [
-        "Pendant ses douze travaux, il y a vaincu le géant Antée avant de poursuivre sa quête des légendaires pommes d'or.",
-        "Il a construit les grottes en monument à la mémoire de ses victoires."
+        "Durante sus Doce Trabajos, derrotó aquí al gigante Anteo antes de continuar su búsqueda de las legendarias Manzanas de Oro.",
+        "Construyó las grutas como monumento para conmemorar sus victorias."
     ],
 
     correct: 0

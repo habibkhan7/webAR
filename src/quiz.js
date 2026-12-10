@@ -31,7 +31,7 @@ export function showQuiz(step, nextStep) {
             const correct =
                 index === questions[step].correct
 
-            alert(correct ? "✅ Bonne réponse !" : "❌ Mauvaise réponse !")
+            alert(correct ? "✅ ¡Respuesta correcta!" : "❌ ¡Respuesta incorrecta!")
 
             setTimeout(() => {
 
