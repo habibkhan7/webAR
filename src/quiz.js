@@ -3,15 +3,18 @@ import { questions } from "./questions"
 export function showQuiz(step, nextStep) {
 
     const quiz = document.getElementById("quizUI")
+    const questionText = document.getElementById("questionText")
+    const buttons = document.querySelectorAll(".answerBtn")
 
     quiz.style.display = "flex"
 
-    document.getElementById("questionText").innerText =
-        questions[step].question
+    questionText.innerText = questions[step].question
 
-    const buttons = document.querySelectorAll(".answerBtn")
+    let answered = false
 
     buttons.forEach((button, index) => {
+
+        button.disabled = false
 
         if (index < questions[step].answers.length) {
 
@@ -26,18 +29,24 @@ export function showQuiz(step, nextStep) {
 
         button.onclick = () => {
 
-            quiz.style.display = "none"
+            if (answered) return
+            answered = true
 
-            const correct =
-                index === questions[step].correct
+            const correct = index === questions[step].correct
 
-            alert(correct ? "✅ ¡Respuesta correcta!" : "❌ ¡Respuesta incorrecta!")
+            // Show feedback on the quiz card instead of alert(),
+            // because alert() freezes the AR camera on iPhone.
+            questionText.innerText = correct ? "✅ ¡Respuesta correcta!" : "❌ ¡Respuesta incorrecta!"
+
+            buttons.forEach(b => b.disabled = true)
 
             setTimeout(() => {
 
+                quiz.style.display = "none"
+
                 nextStep()
 
-            }, 500)
+            }, 1500)
 
         }
 

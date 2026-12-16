@@ -18,6 +18,16 @@ export function initTour() {
 
         document.getElementById("startUI").style.display = "none"
 
+        // iPhone only lets audio play later if it was started by a tap.
+        // Start and pause each track now, inside this tap, so the later
+        // narrations are allowed to play after the quizzes.
+        audios.forEach(audio => {
+
+            audio.play().catch(() => {})
+            audio.pause()
+
+        })
+
         playStep(0)
 
         startButton.disabled = true
@@ -44,7 +54,9 @@ function playStep(index) {
 
     audio.play().catch(err => {
 
+        // If the narration cannot start, go straight to its quiz so the tour does not get stuck.
         console.log(err)
+        showQuiz(index, nextStep)
 
     })
 
